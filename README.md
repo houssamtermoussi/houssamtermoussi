@@ -35,7 +35,7 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=houssamtermoussi&theme=transparent&hide_border=true" height="195" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=houssamtermoussi&theme=transparent&hide_border=true&layout=compact&count_private=true" height="195" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=houssamtermoussi&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact" height="195" />
 </p>
 
 # Contribution Graph:
