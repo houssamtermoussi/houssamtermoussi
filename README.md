@@ -33,7 +33,18 @@
 
 # GitHub Stats:
 
-![](https://streak-stats.demolab.com/?user=houssamtermoussi\&theme=transparent\&hide_border=true) ![](top-langs.svg)
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://streak-stats.demolab.com/?user=houssamtermoussi&theme=transparent&hide_border=true" height="195" />
+      </td>
+      <td>
+        <img src="top-langs.svg" height="195" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 # Contribution Graph:
 
