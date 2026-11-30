@@ -33,18 +33,10 @@
 
 # GitHub Stats:
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://streak-stats.demolab.com/?user=houssamtermoussi&theme=transparent&hide_border=true" height="195" />
-      </td>
-      <td>
-        <img src="top-langs.svg" height="195" />
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=houssamtermoussi&theme=transparent&hide_border=true" height="195" />
+  <img src="top-langs.svg" height="195" />
+</p>
 
 # Contribution Graph:
 
