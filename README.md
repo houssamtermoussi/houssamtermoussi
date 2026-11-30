@@ -33,7 +33,7 @@
 
 # GitHub Stats:
 
-![](https://streak-stats.demolab.com/?user=houssamtermoussi\&theme=transparent\&hide_border=true) ![](https://github-readme-stats.shion.dev/api/top-langs/?username=houssamtermoussi\&theme=transparent\&hide_border=true\&include_all_commits=false\&count_private=false\&layout=compact)
+![](https://streak-stats.demolab.com/?user=houssamtermoussi\&theme=transparent\&hide_border=true) ![](top-langs.svg)
 
 # Contribution Graph:
 

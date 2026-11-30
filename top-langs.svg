@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="198" viewBox="0 0 348 198" role="img" aria-label="Most Used Languages">
+<rect width="100%" height="100%" fill="#0d1117"/>
+<text x="16" y="28" fill="#4379E5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Most Used Languages</text>
+<defs><clipPath id="bar"><rect x="16" y="48" width="316" height="8" rx="4"/></clipPath></defs>
+<g clip-path="url(#bar)">
+<rect x="16.00" y="48" width="92.22" height="8" fill="#4F5D95"/>
+<rect x="108.22" y="48" width="65.91" height="8" fill="#3178c6"/>
+<rect x="174.13" y="48" width="65.44" height="8" fill="#41b883"/>
+<rect x="239.57" y="48" width="20.48" height="8" fill="#dea584"/>
+<rect x="260.04" y="48" width="15.91" height="8" fill="#00B4AB"/>
+<rect x="275.96" y="48" width="14.83" height="8" fill="#f1e05a"/>
+<rect x="290.79" y="48" width="14.37" height="8" fill="#ff3e00"/>
+<rect x="305.15" y="48" width="9.44" height="8" fill="#563d7c"/>
+<rect x="314.59" y="48" width="17.41" height="8" fill="#6e7681"/>
+</g>
+<circle cx="21" cy="82" r="5" fill="#4F5D95"/>
+<text x="34" y="86" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">PHP 29,18%</text>
+<circle cx="21" cy="106" r="5" fill="#3178c6"/>
+<text x="34" y="110" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">TypeScript 20,86%</text>
+<circle cx="21" cy="130" r="5" fill="#41b883"/>
+<text x="34" y="134" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Vue 20,71%</text>
+<circle cx="21" cy="154" r="5" fill="#dea584"/>
+<text x="34" y="158" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Rust 6,48%</text>
+<circle cx="21" cy="178" r="5" fill="#00B4AB"/>
+<text x="34" y="182" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Dart 5,04%</text>
+<circle cx="193" cy="82" r="5" fill="#f1e05a"/>
+<text x="206" y="86" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">JavaScript 4,69%</text>
+<circle cx="193" cy="106" r="5" fill="#ff3e00"/>
+<text x="206" y="110" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Svelte 4,55%</text>
+<circle cx="193" cy="130" r="5" fill="#563d7c"/>
+<text x="206" y="134" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">CSS 2,99%</text>
+<circle cx="193" cy="154" r="5" fill="#6e7681"/>
+<text x="206" y="158" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Other 5,51%</text>
+</svg>
