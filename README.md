@@ -10,7 +10,9 @@
 
 <img src="frame.svg" alt="Houssam" width="240" align="right" />
 
+<h3>
 I'm a software developer passionate about building real applications and automating AI workflows. I love turning ideas into working products — from the first concept to a polished, usable app. If you need a developer for your project, let's build it together.
+</h3>
 
 <br clear="right">
 
