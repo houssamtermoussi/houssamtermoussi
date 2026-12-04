@@ -11,7 +11,7 @@
 <img src="frame.svg" alt="Houssam" width="240" align="right" />
 
 <h3>
-I'm a software developer passionate about building real applications and automating AI workflows. I love turning ideas into working products — from the first concept to a polished, usable app. If you need a developer for your project, let's build it together.
+I'm a <span style="color:#4379E5">software developer</span> passionate about building <span style="color:#4379E5">real applications</span> and automating <span style="color:#4379E5">AI workflows</span>. I love turning ideas into <span style="color:#4379E5">working products</span> — from the first concept to a <span style="color:#4379E5">polished, usable app</span>. If you need a developer for your project, let's <span style="color:#4379E5">build it together</span>.
 </h3>
 
 <br clear="right">
