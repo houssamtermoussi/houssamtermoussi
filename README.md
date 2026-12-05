@@ -11,7 +11,7 @@
 <img src="frame.svg" alt="Houssam" width="240" align="right" />
 
 <h3>
-I'm a <img src="keywords/software-developer.svg" alt="software developer" align="absmiddle" height="22" /> passionate about building <img src="keywords/real-applications.svg" alt="real applications" align="absmiddle" height="22" /> and automating <img src="keywords/ai-workflows.svg" alt="AI workflows" align="absmiddle" height="22" />. I love turning ideas into <img src="keywords/working-products.svg" alt="working products" align="absmiddle" height="22" /> — from the first concept to a <img src="keywords/polished-usable-app.svg" alt="polished, usable app" align="absmiddle" height="22" />. If you need a developer for your project, let's <img src="keywords/build-it-together.svg" alt="build it together" align="absmiddle" height="22" />.
+I'm a <img src="keywords/software-developer.png" alt="software developer" align="absmiddle" height="20" /> passionate about building <img src="keywords/real-applications.png" alt="real applications" align="absmiddle" height="20" /> and automating <img src="keywords/ai-workflows.png" alt="AI workflows" align="absmiddle" height="20" />. I love turning ideas into <img src="keywords/working-products.png" alt="working products" align="absmiddle" height="20" /> — from the first concept to a <img src="keywords/polished-usable-app.png" alt="polished, usable app" align="absmiddle" height="20" />. If you need a developer for your project, let's <img src="keywords/build-it-together.png" alt="build it together" align="absmiddle" height="20" />.
 </h3>
 
 <br clear="right">
