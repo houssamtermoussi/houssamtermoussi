@@ -29,7 +29,7 @@ I'm a software developer passionate about building real applications and automat
 # Tech Stack:
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="42" width="42" alt="PHP" />
+  <img src="icons/php.svg" height="42" width="42" alt="PHP" />
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="42" width="42" alt="Python" />
   &nbsp;
