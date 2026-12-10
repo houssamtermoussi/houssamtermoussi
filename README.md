@@ -29,7 +29,78 @@ I'm a software developer passionate about building real applications and automat
 # Tech Stack:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,py,go,rust,dart,kotlin,ts,js,express,flutter,laravel,nextjs,nodejs,vue,svelte,vite,bun,mysql,postgres,sqlite,mongodb,prisma,git,github,docker,linux&perline=13" alt="Tech Stack" />
+  <img src="https://cdn.simpleicons.org/php" height="42" width="42" alt="PHP" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/python" height="42" width="42" alt="Python" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/go" height="42" width="42" alt="Go" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/FFFFFF" />
+    <img src="https://cdn.simpleicons.org/rust" height="42" width="42" alt="Rust" />
+  </picture>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/dart" height="42" width="42" alt="Dart" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/kotlin" height="42" width="42" alt="Kotlin" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/typescript" height="42" width="42" alt="TypeScript" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/javascript" height="42" width="42" alt="JavaScript" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/FFFFFF" />
+    <img src="https://cdn.simpleicons.org/express" height="42" width="42" alt="Express" />
+  </picture>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/flutter" height="42" width="42" alt="Flutter" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/laravel" height="42" width="42" alt="Laravel" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/FFFFFF" />
+    <img src="https://cdn.simpleicons.org/nextdotjs" height="42" width="42" alt="Next.js" />
+  </picture>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs" height="42" width="42" alt="Node.js" />
+  <br><br>
+  <img src="https://cdn.simpleicons.org/vuedotjs" height="42" width="42" alt="Vue.js" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/svelte" height="42" width="42" alt="Svelte" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/vite" height="42" width="42" alt="Vite" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/bun/FFFFFF" />
+    <img src="https://cdn.simpleicons.org/bun" height="42" width="42" alt="Bun" />
+  </picture>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/mysql" height="42" width="42" alt="MySQL" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql" height="42" width="42" alt="PostgreSQL" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/sqlite/8FDBFF" />
+    <img src="https://cdn.simpleicons.org/sqlite" height="42" width="42" alt="SQLite" />
+  </picture>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb" height="42" width="42" alt="MongoDB" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/prisma/FFFFFF" />
+    <img src="https://cdn.simpleicons.org/prisma" height="42" width="42" alt="Prisma" />
+  </picture>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/git" height="42" width="42" alt="Git" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" />
+    <img src="https://cdn.simpleicons.org/github" height="42" width="42" alt="GitHub" />
+  </picture>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/docker" height="42" width="42" alt="Docker" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/linux" height="42" width="42" alt="Linux" />
 </p>
 
 # GitHub Stats:
